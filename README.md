@@ -1,4 +1,4 @@
-# Solutions
+# Solutions 
 
 Python practice for data structures and algorithms, organized into 33 Jupyter notebooks. Explore a topic, test yourself, or open a notebook to try the code.
 
